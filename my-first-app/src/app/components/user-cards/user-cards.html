@@ -1,0 +1,8 @@
+<div class="user-card">
+  <img [src]="avatarUrl" alt="Аватар користувача" />
+  <h2>Ім'я користувача {{ username }}</h2>
+  <p>Посада: {{ role }}</p>
+  <p>Кількість навичок {{ skillsCount }}</p>
+  <p>Подвоєна кількість навичок {{ skillsCount * 2 }}</p>
+  <button [disabled]="isOnline === false" (click)="sendMessage()">Надіслати повідомлення</button>
+</div>

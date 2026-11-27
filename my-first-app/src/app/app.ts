@@ -1,9 +1,10 @@
 import { Component, signal } from '@angular/core';
-import { UserProfile } from './user-profile/user-profile';
+import { UserProfile } from './components/user-profile/user-profile';
+import { UserCards } from './components/user-cards/user-cards';
 
 @Component({
   selector: 'app-root',
-  imports: [UserProfile],
+  imports: [UserProfile, UserCards],
   templateUrl: './app.html',
   styleUrl: './app.css',
 })
