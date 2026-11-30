@@ -1,0 +1,9 @@
+<header>
+  @if (isLoggedIn) {
+    <h2>Вітаємо, {{ username }}!</h2>
+    <button>Вийти</button>
+  } @else {
+    <button>Увійти</button>
+    <button>Зареєструватися</button>
+  }
+</header>
