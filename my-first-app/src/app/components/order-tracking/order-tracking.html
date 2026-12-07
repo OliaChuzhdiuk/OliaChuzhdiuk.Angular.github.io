@@ -1,0 +1,22 @@
+<div class="status-buttons">
+  <button (click)="changeOrderStatus('pending')" class="pending">Очікує підтвердження</button>
+  <button (click)="changeOrderStatus('shipping')" class="shipping">В дорозі</button>
+  <button (click)="changeOrderStatus('delivered')" class="delivered">Доставлено</button>
+  <button (click)="changeOrderStatus('cancelled')" class="cancelled">Скасовано</button>
+</div>
+<div class="status-info">
+  @switch (orderStatus) {
+    @case ('pending') {
+      <p class="status pending">Ваше замовлення очікує підтвердження.</p>
+    }
+    @case ('shipping') {
+      <p class="status shipping">Ваше замовлення в дорозі.</p>
+    }
+    @case ('delivered') {
+      <p class="status delivered">Ваше замовлення доставлено.</p>
+    }
+    @case ('cancelled') {
+      <p class="status cancelled">Ваше замовлення скасовано.</p>
+    }
+  }
+</div>

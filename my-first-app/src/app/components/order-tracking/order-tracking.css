@@ -1,0 +1,45 @@
+.order-tracking {
+  max-width: 600px;
+  padding: 20px;
+}
+
+.status-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+button {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  background-color: #e5e7eb;
+}
+
+.status {
+  margin-top: 20px;
+  padding: 12px;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+.pending {
+  background-color: #fef3c7;
+  color: #92400e;
+}
+
+.shipping {
+  background-color: #dbeafe;
+  color: #1e40af;
+}
+
+.delivered {
+  background-color: #dcfce7;
+  color: #166534;
+}
+
+.cancelled {
+  background-color: #fee2e2;
+  color: #991b1b;
+}
