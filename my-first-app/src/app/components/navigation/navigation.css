@@ -1,0 +1,21 @@
+.navigation {
+  display: flex;
+  gap: 20px;
+  padding: 15px 25px;
+  background-color: #f1f5f9;
+}
+
+.navigation a {
+  text-decoration: none;
+  color: #334155;
+  font-weight: 600;
+}
+
+.navigation a:hover {
+  color: #2563eb;
+}
+
+.navigation a.active {
+  color: #2563eb;
+  border-bottom: 2px solid #2563eb;
+}
