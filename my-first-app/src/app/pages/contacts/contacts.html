@@ -1,0 +1,80 @@
+<section class="contacts">
+  <h1>Зв'яжіться з нами</h1>
+
+  <form #contactForm="ngForm" (ngSubmit)="onSubmit()">
+    <div>
+      <label for="name">Ім'я</label>
+
+      <input
+        id="name"
+        type="text"
+        name="name"
+        [(ngModel)]="contact.name"
+        required
+        #name="ngModel"
+      />
+
+      @if (name.invalid && name.touched) {
+        <small>Введіть своє ім'я</small>
+      }
+    </div>
+
+    <div>
+      <label for="email">Email</label>
+
+      <input
+        id="email"
+        type="email"
+        name="email"
+        [(ngModel)]="contact.email"
+        required
+        email
+        #email="ngModel"
+      />
+
+      @if (email.invalid && email.touched) {
+        <small>Введіть коректний Email</small>
+      }
+    </div>
+
+    <div>
+      <label for="subject">Тема</label>
+
+      <input
+        id="subject"
+        type="text"
+        name="subject"
+        [(ngModel)]="contact.subject"
+        required
+        #subject="ngModel"
+      />
+
+      @if (subject.invalid && subject.touched) {
+        <small>Введіть тему повідомлення</small>
+      }
+    </div>
+
+    <div>
+      <label for="message">Повідомлення</label>
+
+      <textarea
+        id="message"
+        name="message"
+        [(ngModel)]="contact.message"
+        required
+        #message="ngModel"
+      ></textarea>
+
+      @if (message.invalid && message.touched) {
+        <small>Введіть повідомлення</small>
+      }
+    </div>
+
+    <button type="submit" [disabled]="contactForm.invalid">Надіслати повідомлення</button>
+  </form>
+
+  @if (isSubmitted) {
+    <p>Дякуємо! Ваше повідомлення прийнято.</p>
+  }
+  <app-location-map location="Дубно, Рівненська область"> </app-location-map>
+</section>

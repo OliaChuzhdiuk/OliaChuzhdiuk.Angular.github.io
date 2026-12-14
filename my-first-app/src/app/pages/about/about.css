@@ -1,0 +1,17 @@
+.about {
+  max-width: 800px;
+  margin: 30px auto;
+  padding: 20px;
+}
+
+h1 {
+  color: #2563eb;
+}
+
+h2 {
+  margin-top: 25px;
+}
+
+li {
+  margin-bottom: 8px;
+}
