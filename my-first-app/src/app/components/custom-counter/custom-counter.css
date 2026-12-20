@@ -1,0 +1,11 @@
+div {
+  padding: 15px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+button {
+  padding: 8px 15px;
+  cursor: pointer;
+  margin-right: 5px;
+}
