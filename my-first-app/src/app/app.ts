@@ -10,6 +10,8 @@ import { Component, signal } from '@angular/core';
 // import { CustomCounter } from './components/custom-counter/custom-counter';
 import { Highlight } from './directive/highlight';
 import { OnlyNumbers } from './directive/only-numbers';
+import { TruncatePipe } from './pipes/truncate-pipe';
+import { MaskPipe } from './pipes/mask-pipe';
 
 @Component({
   selector: 'app-root',
@@ -24,6 +26,8 @@ import { OnlyNumbers } from './directive/only-numbers';
     // CustomCounter,
     Highlight,
     OnlyNumbers,
+    TruncatePipe,
+    MaskPipe,
   ],
   templateUrl: './app.html',
   styleUrl: './app.css',
@@ -32,4 +36,15 @@ export class App {
   protected readonly title = signal('my-first-app');
   parentCount = signal(10);
   myColor = 'lightblue';
+  longDescription =
+    'Angular is a powerful framework for building modern web applications. It provides tools for creating dynamic and scalable applications.';
+
+  isExpanded = signal(false);
+
+  toggleText(): void {
+    this.isExpanded.update((value) => !value);
+  }
+
+  cardNumber = '4149499100001234';
+  phoneNumber = '380671234567';
 }

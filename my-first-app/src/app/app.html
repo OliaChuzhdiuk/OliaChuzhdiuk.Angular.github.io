@@ -21,3 +21,25 @@
 <label for="phone">Номер телефону:</label>
 
 <input id="phone" type="text" appOnlyNumbers placeholder="Введіть номер" />
+
+<h3>Скорочення тексту</h3>
+
+<p>{{ longDescription | truncate }}</p>
+
+<p>{{ longDescription | truncate: 30 }}</p>
+
+<p>
+  @if (isExpanded()) {
+    {{ longDescription }}
+    <span class="toggle-text" (click)="toggleText()"> [Згорнути] </span>
+  } @else {
+    {{ longDescription | truncate: 30 }}
+    <span class="toggle-text" (click)="toggleText()"> [Читати далі] </span>
+  }
+</p>
+
+<h3>Приховування конфіденційної інформації</h3>
+
+<p>Номер картки: {{ cardNumber | mask }}</p>
+
+<p>Номер телефону: {{ phoneNumber | mask }}</p>
